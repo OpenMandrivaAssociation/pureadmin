@@ -12,6 +12,10 @@ License:	GPL
 Group:		Networking/File transfer
 Source0:	http://dl.sourceforge.net/purify/%{name}-%{version}.tar.bz2
 URL:		https://purify.sourceforge.net/
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	fam-devel pkgconfig intltool autoconf2.5
 BuildRequires:	pkgconfig(libglade-2.0)
 Requires:	pure-ftpd
